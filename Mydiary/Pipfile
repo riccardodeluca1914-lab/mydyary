@@ -1,0 +1,6 @@
+[packages]
+sqlalchemy = "*"
+flask = "*"
+flask-sqlalchemy = "*"
+
+[dev-packages]
